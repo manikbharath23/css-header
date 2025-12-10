@@ -1,0 +1,46 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.container{
+    border: 2px solid rebeccapurple;
+    /* width: 10vh; */
+}
+
+.icon{
+    display: none;
+    font-size: 40px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.container>*{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    background-color: aquamarine;
+   
+}
+@media screen and (max-width : 600px){
+.icon{
+    display: block;
+}
+.container{
+    display: none;
+}
+
+#check:checked~.container{
+    display: block;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+}
+}
+#check{
+    display: none;
+}
